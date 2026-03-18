@@ -1,4 +1,4 @@
-const key = "b9ad1959a7dab98c95be61245eb5db6b"
+const key = ""// <- coloque aqui sua key
 
 function colocarDadosNaTela(dados) {
     console.log(dados)
